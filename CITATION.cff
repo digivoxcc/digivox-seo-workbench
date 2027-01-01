@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you reference this project, please cite the release you tested."
+title: "Digivox SEO Workbench"
+type: software
+authors:
+  - name: "Digivox SEO Workbench project"
+version: "0.7.0-rc.1"
+license: Apache-2.0

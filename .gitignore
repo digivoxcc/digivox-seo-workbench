@@ -1,0 +1,11 @@
+/workspace/
+/.venv/
+/.env
+/.env.*
+/dist/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+.DS_Store
+/example-review.zip
